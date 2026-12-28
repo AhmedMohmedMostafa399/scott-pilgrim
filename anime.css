@@ -25,7 +25,9 @@ body{
     background-color: #080808;
     border-bottom: 3px solid #ef4444;
     box-shadow: 0 4px 20px rgba(0,0,0,0.85);
-
+}
+.top-bar:hover{
+    border-bottom: 3px solid #ffffff;
 }
 .top-bar img{
     height: 150px;
@@ -49,7 +51,7 @@ body{
     transform:scale(1.02);
     color: white;
     background-color: #ef4444;
-    border-bottom: 3px solid rgba(239, 68, 68, 0.45);
+    border: 3px solid #ffffff;
 }
 h2{
     font-size: 30px;
@@ -60,4 +62,79 @@ h2{
     border-bottom: 3px solid #ef4444;
     padding-top: 10px;
     padding-bottom: 10px;
+}
+h2:hover{
+    transform: scale(1.02);
+    border-top: 3px solid #ffffff;
+    border-bottom: 3px solid #ffffff;
+}
+#About {
+    display: flex;
+}
+#About img{
+    border: 3px solid #ef4444;
+    transition: all 0.2s ease;
+    margin: 15px;
+    border-radius: 5px;
+}
+#About img:hover {
+    transform: scale(1.02);
+    border: 3px solid #ffffff;
+}
+.text{
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#Characters{
+    display: flex;
+}
+.character1 , .character2 , .character3 , .character4 {
+    margin: 7px;
+    background-color: #080808;
+    border: 3px solid #ef4444;
+    transition: all 0.2s ease;
+    border-radius: 5px;
+    flex: 1;
+    min-width: 250px;
+    padding: 15px;
+}
+.character1:hover , .character2:hover , .character3:hover , .character4:hover{
+    transform: scale(1.02);
+    border: 3px solid #ffffff;
+}
+h3{
+    font-size: 24px;
+    text-align: center;
+}
+.character1 p , .character2 p, .character3 p, .character4 p{
+    font-size: 20px;
+    margin: 10px;
+}
+.character1{
+    background-size: contain ;
+    background-image: 
+    linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
+    url("flowers.png");
+}
+.character2{
+    background-size: contain ;
+    background-image: 
+    linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
+    url("scott.png");
+}
+.character3{
+    background-size: contain ;
+    background-image: 
+    linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
+    url("wells.png");
+}
+.character4{
+    background-size: contain ;
+    background-image: 
+    linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
+    url("knives.png");
 }
