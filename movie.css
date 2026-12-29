@@ -1,0 +1,216 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    background-color: #111111;
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+}
+.top-bar{
+    display : flex;
+    align-items: center;
+    justify-content: center;
+    position : sticky;
+    top: 0 ;
+    width: 100%;
+    margin: 0;
+    gap: 35px;
+    flex-wrap: wrap ;
+    padding: 12px 20px;
+    background-color: #080808;
+    border-bottom: 3px solid #3b82f6;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.85);
+}
+.top-bar:hover{
+    border-bottom: 3px solid #ffffff;
+}
+.top-bar img{
+    height: 150px;
+    width: auto;
+    mix-blend-mode: lighten;
+}
+.top-bar a{
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(31, 45, 63);
+    transition: all 0.2s ease;
+    background-color: rgba(59, 130, 246, 0.12);
+}
+.top-bar a:hover{
+    transform:scale(1.02);
+    color: white;
+    background-color: #3b82f6;
+    border: 3px solid #ffffff;
+}
+h2{
+    font-size: 30px;
+    margin-top: 40px;
+    text-align: center;
+    background-color: black;
+    border-top: 3px solid #3b82f6;
+    border-bottom: 3px solid #3b82f6;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+h2:hover{
+    transform: scale(1.02);
+    border-top: 3px solid #ffffff;
+    border-bottom: 3px solid #ffffff;
+}
+#About {
+    display: flex;
+}
+#About img{
+    border: 3px solid #3b82f6;
+    transition: all 0.2s ease;
+    margin: 15px;
+    border-radius: 5px;
+}
+#About img:hover {
+    transform: scale(1.02);
+    border: 3px solid #ffffff;
+}
+.text{
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#Characters{
+    display: flex;
+}
+.character1 , .character2 , .character3 , .character4 {
+    margin: 7px;
+    background-color: #080808;
+    border: 3px solid #3b82f6;
+    transition: all 0.2s ease;
+    border-radius: 5px;
+    flex: 1;
+    min-width: 250px;
+    padding: 15px;
+}
+.character1:hover , .character2:hover , .character3:hover , .character4:hover{
+    transform: scale(1.02);
+    border: 3px solid #ffffff;
+}
+h3{
+    font-size: 24px;
+    text-align: center;
+}
+.character1 p , .character2 p, .character3 p, .character4 p{
+    font-size: 20px;
+    margin: 10px;
+}
+.actorcard1 .back{
+    background-size: contain ;
+    background-image: 
+    linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
+    url("scott3.png");
+}
+.actorcard2 .back{
+    background-size: contain ;
+    background-image: 
+    linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQylTGUWjc8gxwHqciXtcIEAhopO8LX2R615TUClYV8c-M6qqaJaqNT1i5f&s=10");
+}
+.actorcard3 .back{
+    background-size: contain ;
+    background-image: 
+    linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
+    url("https://i.pinimg.com/736x/af/99/80/af99804e48644a2f95926c3c70b0163b.jpg");
+}
+.actorcard4 .back{
+    background-size: contain ;
+    background-image: 
+    linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
+    url("https://i.pinimg.com/736x/4f/d6/0f/4fd60f671f7ffb5d84c2b9e12ee8284f.jpg");
+}
+
+#Actors {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+}
+#Actors p{
+    margin : 5px;
+    font-size: 20px;
+}
+.actorcard1 , .actorcard2 , .actorcard3 , .actorcard4 {
+    position: relative;
+    flex: 1;
+    min-width: 240px;
+    max-width: 320px;
+    height: 380px;
+    perspective: 1000px;
+}
+
+.front , .back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    border: 3px solid #3b82f6;
+    background-color: #080808;
+    backface-visibility: hidden;
+    transition: all 0.6s ease;
+}
+.front{
+    transform: rotateY(0deg);
+}
+
+.back{
+    transform: rotateY(180deg);
+    border-color: #ffffff;
+}
+
+.actorcard1:hover .front , .actorcard2:hover .front  , .actorcard3:hover .front , .actorcard4:hover .front {
+    transform: rotateY(180deg);
+}
+
+.actorcard1:hover .back , .actorcard2:hover .back, .actorcard3:hover .back, .actorcard4:hover .back{
+    transform: rotate(0deg);
+}
+
+
+.front img, .back img{
+    width: 100%;
+    height:80%;
+    object-fit: cover;
+    object-position: center top;
+    
+}
+.front h3, .back h3{
+    text-align: center;
+    font-size: 22px;
+}
+#Imdb{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+#Imdb p{
+    font-size: 20px;
+    text-align: center;
+
+}
+#Imdb a{
+    color: #ffffff;
+}
+#Imdb:hover a{
+    color: #3b82f6;
+}
