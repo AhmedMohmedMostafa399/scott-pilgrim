@@ -138,3 +138,76 @@ h3{
     linear-gradient(rgba(8, 8, 8, 0.72), rgba(8, 8, 8, 0.90)),
     url("knives.png");
 }
+
+#Actors {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+.actorcard{
+    position: relative;
+    flex: 1;
+    min-width: 240px;
+    max-width: 320px;
+    height: 380px;
+    perspective: 1000px;
+}
+
+.front , .back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    border: 3px solid #ef4444;
+    background-color: #080808;
+    backface-visibility: hidden;
+    transition: all 0.6s ease;
+}
+.front{
+    transform: rotateY(0deg);
+}
+
+.back{
+    transform: rotateY(180deg);
+    border-color: #ffffff;
+}
+
+.actorcard:hover .front {
+    transform: rotateY(180deg);
+}
+
+.actorcard:hover .back{
+    transform: rotate(0deg);
+}
+
+
+.front img, .back img{
+    width: 100%;
+    height:80%;
+    object-fit: cover;
+    object-position: center top;
+    
+}
+.front h3, .back h3{
+    text-align: center;
+    font-size: 22px;
+}
+#Imdb{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+#Imdb p{
+    font-size: 20px;
+    text-align: center;
+
+}
+#Imdb a{
+    color: #ffffff;
+}
+#Imdb:hover a{
+    color: #ef4444;
+}
